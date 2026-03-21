@@ -1,0 +1,24 @@
+# Arduino / ESP32 build artifacts
+build/
+.arduino15/
+*.hex
+*.elf
+*.bin
+*.map
+*.lst
+
+# Arduino IDE temp files
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/*.log
+
+# Windows
+desktop.ini
+$RECYCLE.BIN/
+
+# Node / toolchain
+node_modules/
